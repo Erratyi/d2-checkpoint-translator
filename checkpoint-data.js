@@ -7,12 +7,16 @@ window.D2_CHECKPOINT_DATA = {
     {
       "id": "dungeon",
       "name": "地牢"
+    },
+    {
+      "id": "story",
+      "name": "主线"
     }
   ],
   "activities": [
     {
       "type": "raid",
-      "name": "梦魇",
+      "name": "梦魇根源",
       "token": "ron",
       "master": true,
       "checkpoints": [
@@ -72,7 +76,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "门徒",
+      "name": "门徒誓约",
       "token": "votd",
       "master": true,
       "checkpoints": [
@@ -104,7 +108,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "王陨",
+      "name": "国王的陨落",
       "token": "kf",
       "master": true,
       "checkpoints": [
@@ -144,7 +148,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "克洛塔",
+      "name": "克洛塔的末日",
       "token": "ce",
       "master": true,
       "checkpoints": [
@@ -164,7 +168,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "遗愿",
+      "name": "最后遗愿",
       "token": "lw",
       "master": false,
       "checkpoints": [
@@ -188,7 +192,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "地窖",
+      "name": "深石地窖",
       "token": "dsc",
       "master": false,
       "checkpoints": [
@@ -212,7 +216,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "宝库",
+      "name": "玻璃拱顶",
       "token": "vog",
       "master": true,
       "checkpoints": [
@@ -236,7 +240,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "raid",
-      "name": "花园",
+      "name": "救赎花园",
       "token": "gos",
       "master": false,
       "checkpoints": [
@@ -396,7 +400,7 @@ window.D2_CHECKPOINT_DATA = {
     },
     {
       "type": "dungeon",
-      "name": "深坑",
+      "name": "异端深渊",
       "token": "poh",
       "master": false,
       "checkpoints": [
@@ -463,6 +467,150 @@ window.D2_CHECKPOINT_DATA = {
         {
           "name": "隐藏箱2",
           "token": "chest2"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "name": "反叛",
+      "token": "r",
+      "master": true,
+      "checkpoints": [
+        {
+          "name": "帝国",
+          "token": "1"
+        },
+        {
+          "name": "勇猛仆从",
+          "token": "2"
+        },
+        {
+          "name": "冷落之境",
+          "token": "3"
+        },
+        {
+          "name": "漫长骗局",
+          "token": "4"
+        },
+        {
+          "name": "荣耀长存",
+          "token": "5"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "name": "终焉之形",
+      "token": "fs",
+      "master": true,
+      "checkpoints": [
+        {
+          "name": "轮回",
+          "token": "1"
+        },
+        {
+          "name": "诱惑",
+          "token": "2"
+        },
+        {
+          "name": "诠释",
+          "token": "3"
+        },
+        {
+          "name": "安魂曲",
+          "token": "4"
+        },
+        {
+          "name": "飞升",
+          "token": "5"
+        },
+        {
+          "name": "异议",
+          "token": "6"
+        },
+        {
+          "name": "破除圣像",
+          "token": "7"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "name": "光陨之秋",
+      "token": "lf",
+      "master": true,
+      "checkpoints": [
+        {
+          "name": "初次接触",
+          "token": "1"
+        },
+        {
+          "name": "围困",
+          "token": "2"
+        },
+        {
+          "name": "败落",
+          "token": "3"
+        },
+        {
+          "name": "极速快感",
+          "token": "4"
+        },
+        {
+          "name": "一触即发",
+          "token": "5"
+        },
+        {
+          "name": "时日无多",
+          "token": "6"
+        },
+        {
+          "name": "一往无前",
+          "token": "7"
+        },
+        {
+          "name": "铤而走险",
+          "token": "8"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "name": "邪姬魅影",
+      "token": "wq",
+      "master": true,
+      "checkpoints": [
+        {
+          "name": "到来",
+          "token": "1"
+        },
+        {
+          "name": "调查",
+          "token": "2"
+        },
+        {
+          "name": "机灵",
+          "token": "3"
+        },
+        {
+          "name": "交流",
+          "token": "4"
+        },
+        {
+          "name": "镜像",
+          "token": "5"
+        },
+        {
+          "name": "狡诈",
+          "token": "6"
+        },
+        {
+          "name": "最后机会",
+          "token": "7"
+        },
+        {
+          "name": "仪式",
+          "token": "8"
         }
       ]
     }
