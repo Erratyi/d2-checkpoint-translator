@@ -255,6 +255,70 @@ window.D2_CHECKPOINT_DATA = {
       ]
     },
     {
+      "type": "raid",
+      "name": "永久沙漠（史诗）",
+      "token": "dpe",
+      "master": false,
+      "checkpoints": [
+        {
+          "name": "尾王（九哥飞）",
+          "token": "1"
+        },
+        {
+          "name": "尾王（哥九飞）",
+          "token": "2"
+        }
+      ]
+    },
+    {
+      "type": "raid",
+      "name": "众神殿卡鲁斯",
+      "token": "p-calus",
+      "master": false,
+      "checkpoints": [
+        {
+          "name": "卡鲁斯",
+          "token": "calus"
+        }
+      ]
+    },
+    {
+      "type": "raid",
+      "name": "众神殿莫格斯",
+      "token": "p-morgeth",
+      "master": false,
+      "checkpoints": [
+        {
+          "name": "莫格斯",
+          "token": "morgeth"
+        }
+      ]
+    },
+    {
+      "type": "raid",
+      "name": "众神殿灾祸",
+      "token": "p-insurrection",
+      "master": false,
+      "checkpoints": [
+        {
+          "name": "战争祭祀",
+          "token": "warpriest"
+        },
+        {
+          "name": "卡鲁斯",
+          "token": "calus"
+        },
+        {
+          "name": "莫格斯",
+          "token": "morgeth"
+        },
+        {
+          "name": "起义首领",
+          "token": "insurrection"
+        }
+      ]
+    },
+    {
       "type": "dungeon",
       "name": "守望者尖塔",
       "token": "sotw",
@@ -467,6 +531,10 @@ window.D2_CHECKPOINT_DATA = {
         {
           "name": "隐藏箱2",
           "token": "chest2"
+        },
+        {
+          "name": "尾王",
+          "token": "boss"
         }
       ]
     },
